@@ -5,7 +5,7 @@
     "alwaysStrict": true,
     "allowJs": true,
     "strict": true,
-    "rootDir": ".",
+    "rootDir": "./src",
     "outDir": "./build",
     "declaration": true,
     "sourceMap": true,
@@ -18,5 +18,5 @@
     "jsxImportSource": "preact",
     "resolveJsonModule": true
   },
-  "include": ["./src", "./wallets", "./vite-env.d.ts"]
+  "include": ["./src", "./vite-env.d.ts"]
 }
