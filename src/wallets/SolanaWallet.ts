@@ -33,7 +33,7 @@ class SolanaWallet implements ChainAbstracted {
     const address = await this.getAddress();
     const seed = hex.encode(window.crypto.getRandomValues(new Uint8Array(32)));
     const msgBuffer = new TextEncoder().encode(`${domain}_${seed}`);
-    const nonce = await window.crypto.subtle.digest("SHA-256", msgBuffer);
+    const nonce = await window.crypto.subtle.digest("SHA-256", new Uint8Array(msgBuffer));
 
     return {
       signed: await this.signIntents(intents || [], { nonce: new Uint8Array(nonce) }),
